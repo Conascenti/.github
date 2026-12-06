@@ -90,10 +90,10 @@ please open an issue first so we can discuss the approach.
 Documentation, examples, vocabulary work, and accounts of real
 workflows are valuable contributions alongside code.
 
-## License
+## Copyright and license
 
-Unless otherwise noted, original code, configuration, and documentation
-in this repository are licensed under the Apache License, Version 2.0.
-See [LICENSE](LICENSE).
+Copyright © 2026 [Colin Fontaine].
+
+Unless otherwise noted, original code, configuration, and documentation in this repository are licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
 
 Third-party components and datasets retain their respective licenses.
