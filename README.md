@@ -92,7 +92,7 @@ workflows are valuable contributions alongside code.
 
 ## Copyright and license
 
-Copyright © 2026 [Colin Fontaine].
+Copyright © 2026 Colin Fontaine.
 
 Unless otherwise noted, original code, configuration, and documentation in this repository are licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
 
